@@ -1,0 +1,502 @@
+body {
+            font-family: Arial, sans-serif;
+            background-color: #fff6de;
+            color: #3E2723;
+            margin: 0;
+            padding: 0;
+        }
+
+        .about-hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+            url("https://images.unsplash.com/photo-1512820790803-83ca734da794") center/cover;
+            color: #fff6de;
+            text-align: center;
+            padding: 100px 20px;
+            max-width: 100% !important;
+        }
+
+        .about-hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            color: #fff6de;
+            font-weight: 500;
+            
+        
+        }
+
+        .about-hero p {
+            font-size: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .about-section {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+
+        .about-text {
+            font-size: 18px;
+            line-height: 1.8;
+            text-align: justify;
+            margin-bottom: 40px;
+            color: #3E2723;
+        }
+
+        .values {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+
+        .team {
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .team h2,
+        .about-section h2,
+        .contact-card h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #3E2723;
+        }
+
+        .team-members {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 50px;
+            margin-top: 30px;
+        }
+
+        .member,
+        .value-card,
+        .contact-card {
+            position: relative; /* Needed for absolute positioning */
+            background: #FDF6E3 ; /* Cream */
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            border: 1px solid #E0CFC2 !important;
+            width: 280px;
+            overflow: hidden;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+
+        /* Hover lift effect */
+        /* Border animation for all cards */
+        .member::before,
+        .member::after,
+        .value-card::before,
+        .value-card::after,
+        .contact-card::before,
+        .contact-card::after {
+            content: "";
+            position: absolute;
+            height: 2px;
+            width: 0;
+            background: #3E2723;
+            transition: width 0.5s linear;
+        }
+
+        .member::before,
+        .value-card::before,
+        .contact-card::before {
+            top: 0;
+            left: 0;
+        }
+
+        .member::after,
+        .value-card::after,
+        .contact-card::after {
+            bottom: 0;
+            right: 0;
+        }
+
+        /* Vertical borders */
+        .member span::before,
+        .member span::after,
+        .value-card span::before,
+        .value-card span::after,
+        .contact-card span::before,
+        .contact-card span::after {
+            content: "";
+            position: absolute;
+            width: 2px;
+            height: 0;
+            background: #3E2723;
+            transition: height 0.5s linear;
+        }
+
+        .member span::before,
+        .value-card span::before,
+        .contact-card span::before {
+            top: 0;
+            right: 0;
+        }
+
+        .member span::after,
+        .value-card span::after,
+        .contact-card span::after {
+            bottom: 0;
+            left: 0;
+        }
+
+        /* Hover animation */
+        .member:hover::before,
+        .member:hover::after,
+        .value-card:hover::before,
+        .value-card:hover::after,
+        .contact-card:hover::before,
+        .contact-card:hover::after {
+            width: 100%;
+        }
+
+        .member:hover span::before,
+        .member:hover span::after,
+        .value-card:hover span::before,
+        .value-card:hover span::after,
+        .contact-card:hover span::before,
+        .contact-card:hover span::after {
+            height: 100%;
+        }
+
+
+
+
+        /* Images section */
+        .member img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        .member h3,
+        .value-card h3,
+        .contact-card h3 {
+            /* font-size: 20px; */
+            margin: 10px 0 5px;
+            color: #3E2723 !important;
+            font-size: 1.5rem;
+            font-weight: 500;
+        }
+
+        .member p.role {
+            font-weight: bold;
+            font-size: 14px;
+            color: #3E2723 !important;
+            margin-bottom: 10px;
+        }
+
+        .member p.bio {
+            font-size: 14px;
+            color: #3E2723 !important;
+            line-height: 1.5;
+            margin-bottom: 10px;
+        }
+
+        /* Social icons container */
+        .member .social-links {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            display: flex;
+            flex-direction: column; /* vertical */
+            gap: 8px;
+            opacity: 0;
+            pointer-events: none; /* Prevent hover conflicts */
+            transition: opacity 0.3s ease;
+        }
+
+        /* Show on hover */
+        .member:hover .social-links {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        /* Social icon styles */
+        .member .social-links a {
+            display: inline-block;
+            margin-right: 7px;
+            width: 35px;
+            height: 35px;
+            line-height: 35px;
+            border-radius: 50%;
+            text-align: center;
+            background: #3E2723; /* Darker Brown */
+            color: #EEDFCC;
+            font-size: 16px;
+            transition: all 0.3s;
+            text-decoration: none;
+                
+        }
+
+        .member .social-links a:hover {
+            background: #FFD54F;
+            color: #3E2723;
+        /* transform: scale(1.1); */
+        }
+
+        /* Hover effect: tilt + lift */
+        .member:hover,
+        .value-card:hover,
+        .contact-card:hover {
+            transform: translateY(-5px);
+            /* transform: rotateX(20deg) rotateY(20deg) scale(1.00); */
+            box-shadow: 0 15px 28px rgba(0,0,0,0.25);
+        } 
+
+        .read-more-btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 16px;
+            background-color: #3E2723;
+            color: #EEDFCC;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            transition: background 0.3s ease;
+        }
+
+        .read-more-btn:hover {
+            color: #3E2723;
+            background-color: #FFD54F;
+        }
+
+        #back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #3E2723;
+            color: #EEDFCC;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 18px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease, transform 0.3s ease;
+            z-index: 999;
+        }
+
+        #back-to-top:hover {
+            background-color: #3E2723;
+            transform: translateY(-3px);
+        }
+
+        /* Show button when scrolling down */
+        #back-to-top.show {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+
+        /* Contact as Info */
+        .contact-section {
+            padding: 50px 20px;
+            color: #3E2723;
+            text-align: center;
+            background: #FDF6E3;
+            width: 100%;
+            font-weight: 500;
+        }
+
+        .contact-header {
+            position: relative;
+            padding: 80px 20px;
+            text-align: center;
+            color: #FDF6E3;
+            background: url('../images/contact_3.png') no-repeat center center;
+            background-size: cover;
+            border-radius: 10px; /* optional */
+            overflow: hidden;
+            margin-bottom: 30px;
+            width: 100%;
+            height: 250px;
+        }
+
+        
+        /* Optional overlay to improve readability */
+        .contact-header::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.5); /* semi-transparent overlay */
+            z-index: 1;
+        }
+
+        .contact-header h2,
+        .contact-header p {
+            position: relative;
+            z-index: 2;
+        }
+
+
+        .contact-card p {
+            font-size: 0.95rem;
+            color: #5C4430; /* soft brown */
+            line-height: 1.6; /* increase line spacing */
+            margin: 6px 0;   /* spacing between lines */
+        }
+
+
+        .contact-cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .contact-card {
+            background: #fffdf8 !important; /* Cream */
+            margin-top: 30px;
+        }
+
+
+        .contact-card i {
+            font-size: 2rem;
+            margin-bottom: 25px;
+            margin-top: 15px;
+        }
+
+        /* Social Icons */
+        .contact-card .social-links {
+            margin-top: 15px;
+        }
+
+        .contact-card .social-links a {
+            display: inline-block;
+            margin: 0 10px;
+            font-size: 1.6rem;
+            color: #3E2723; /* coffee brown */
+            transition: transform 0.4s ease, color 0.4s ease, text-shadow 0.4s ease;
+            position: relative;
+        }
+
+        /* Hover Animation */
+        .contact-card .social-links a:hover {
+            color: #5C4430; /* lighter coffee brown */
+            transform: translateY(-6px) rotate(-10deg); /* lift + rotate */
+            text-shadow: 0 4px 10px rgba(62, 39, 35, 0.35); /* soft glow */
+        }
+
+        /* Optional: smooth back-and-forth floating */
+        .contact-card .social-links a:hover {
+            animation: floatRotate 0.6s ease-in-out forwards;
+        }
+
+        @keyframes floatRotate {
+            0%   { transform: translateY(-6px) rotate(-10deg); }
+            50%  { transform: translateY(-8px) rotate(10deg); }
+            100% { transform: translateY(-6px) rotate(-10deg); }
+        }
+
+
+
+        /* Feedback Content */
+
+        .feedback-block {
+            position: relative;
+            padding: 80px 20px;
+            text-align: center;
+            color: #fff0da; /* creamy text color */
+            background: url('../images/s10.jpg') no-repeat center center;
+            margin-bottom: 50px;
+            background-size: cover;
+            overflow: hidden;
+            font-weight: 500;
+        }
+
+        .feedback-block {
+            position: relative;
+            padding: 80px 20px;
+            text-align: center;
+            color: #fff0da; /* creamy text color */
+            background: url('../images/s10.jpg') no-repeat center center;
+            background-size: cover;
+            margin-bottom: 50px;
+            overflow: hidden;
+            font-weight: 500;
+        }
+
+        /* Dark overlay for readability */
+        .feedback-block::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.6); /* adjust darkness */
+            z-index: 1;
+        }
+
+        /* Content should stay above overlay */
+        .feedback-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            margin: 0 auto;
+            color: #ffffff; /* bright text */
+        }
+
+        /* Headings & Paragraphs */
+        .feedback-content h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: #ffffff; /* force bright */
+        }
+
+        .feedback-content p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+            color: #ffffff; /* force bright */
+        }
+
+        /* Feedback Button */
+        .feedback-btn {
+            display: inline-block;
+            padding: 15px 35px;
+            background-color: #4b2e2e; /* coffee brown button */
+            color: #fff6de; /* light creamy text */
+            border-radius: 50px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: background 0.3s, transform 0.3s;
+        }
+
+        .feedback-btn:hover {
+            background-color: #fff6de; /* slightly darker brown on hover */
+            color: #4b2e2e;
+            transform: scale(1.05);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .feedback-content h2 {
+                font-size: 28px;
+            }
+
+            .feedback-content p {
+                font-size: 16px;
+            }
+        }

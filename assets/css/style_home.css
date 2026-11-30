@@ -1,0 +1,97 @@
+
+
+/*=================================
+Books section
+=================================*/
+
+.section-title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 28px;
+  color: #3E2723 !important;
+}
+
+.book-card {
+  background: #FDF6E3 !important; /* Cream */
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+  transition: transform 0.2s;
+  border: 1px solid #E0CFC2 !important;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+}
+
+.book-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.book-title {
+  font-size: 1rem;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #3E2723 !important; /* Coffee Brown */
+}
+
+.book-author {
+  color: #795548 !important; /* Light Brown */
+  margin: 5px 0;
+}
+
+.book-price {
+  color: #3E2723 !important; 
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* ⭐ Rating */
+.book-rating {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.book-rating .stars {
+  color: #FFD700; /* Yellow for stars */
+}
+
+.book-rating .rating-number {
+  color: #6F4E37; /* Coffee brown for numbers */
+  margin-left: 5px;
+}
+
+/* Buttons */
+.book-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-buy,
+.btn-cart {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+  color: #fff !important;
+  transition: background 0.2s;
+  background: #3E2723 !important; /* Dark Coffee */
+}
+
+.btn-buy:hover,
+.btn-cart:hover {
+  background: #ffe063 !important; /* Slightly lighter */
+  color: #3E2723 !important;
+}
+
+
+
+        

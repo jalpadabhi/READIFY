@@ -1,0 +1,469 @@
+
+book UI mate
+https://online.fliphtml5.com/vvogw/mxwr/#p=6 
+
+
+
+
+
+Pride and Prejudice – Jane Austen						DONE
+👉 https://www.gutenberg.org/ebooks/1342
+
+The Great Gatsby – F. Scott Fitzgerald					DONE
+👉 https://www.gutenberg.org/ebooks/64317
+
+Jane Eyre – Charlotte Brontë								DONE
+👉 https://www.gutenberg.org/ebooks/1260
+
+Moby-Dick – Herman Melville									DONE
+👉 https://www.gutenberg.org/ebooks/2701
+
+War and Peace – Leo Tolstoy										DONE
+👉 https://www.gutenberg.org/ebooks/2600
+
+Wuthering Heights – Emily Brontë								DONE
+👉 https://www.gutenberg.org/ebooks/768
+
+Crime and Punishment – Fyodor Dostoevsky					DONE
+👉 https://www.gutenberg.org/ebooks/2554
+
+Don Quixote – Miguel de Cervantes								DONE
+👉 https://www.gutenberg.org/ebooks/996
+
+A Tale of Two Cities – Charles Dickens							DONE
+👉 https://www.gutenberg.org/ebooks/98
+
+The Little Prince – Antoine de Saint-Exupéry					DONE
+👉 https://www.gutenberg.org/ebooks/11171
+
+She: A History of Adventure – H. Rider Haggard					DONE
+👉 https://www.gutenberg.org/ebooks/3155
+
+The Hound of the Baskervilles – Arthur Conan Doyle					DONE
+👉 https://www.gutenberg.org/ebooks/2852
+
+The Adventures of Sherlock Holmes – Arthur Conan Doyle					DONE
+👉 https://www.gutenberg.org/ebooks/1661
+
+Dracula – Bram Stoker												DONE
+👉 https://www.gutenberg.org/ebooks/345
+
+Frankenstein – Mary Shelley												DONE
+👉 https://www.gutenberg.org/ebooks/84
+
+
+
+To Kill a Mockingbird
+1984
+The Catcher in the Rye
+The Lord of the Rings   == https://pdfdekho.com/view/vLbem-the-lord-of-the-rings-illustrat#google_vignette
+Harry Potter
+And Then There Were None   == None
+Dream of the Red Chamber (some versions restricted)
+The Hobbit																DONE
+The Lion, the Witch and the Wardrobe									DONE
+Stephen King books (The Shining, It, etc.)									IT  = DONE, The Shining = not found
+The Exorcist															DONE
+Bird Box																NONE
+The Haunting of Hill House												DONE
+Psycho																	DONE															
+Hell House															NONE
+The Da Vinci Code														None
+Gone Girl																	NONE
+Shutter Island																NONE
+The Name of the Rose														None
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# 🚀 READIFY WEBSITE — FULL SYSTEM ENHANCEMENT MASTER PROMPT
+
+---
+
+## 🎯 OBJECTIVE
+
+Enhance my EXISTING **PHP + MySQL + JavaScript + AJAX based Online Book Selling Website** by implementing multiple new features, fixes, and improvements.
+
+⚠️ This is NOT a new project. You MUST modify and extend the CURRENT codebase.
+
+---
+
+## ⚠️ STRICT DEVELOPMENT RULES (VERY IMPORTANT)
+
+* DO NOT create a new system
+
+* DO NOT rewrite the entire codebase
+
+* ONLY modify existing files
+
+* Maintain current folder structure and file naming
+
+* Ensure backward compatibility
+
+* DO NOT break any existing functionality
+
+* Use ONLY database-driven logic (NO static data)
+
+* Maintain clean, modular, scalable code
+
+* Ensure all features integrate smoothly
+
+---
+
+## 🔐 CORE REQUIREMENT
+
+✔ All features must:
+
+* Work with existing database
+* Use dynamic data
+* Be fully functional
+* Not break current flows (orders, payment, login, etc.)
+
+---
+
+# 🔹 FEATURE IMPLEMENTATIONS
+
+---
+
+## 1️⃣ BOOK FILTER (WRITER FILTER)
+
+* Remove static writers
+* Fetch 5–6 writers dynamically from database
+* After last writer → show **"More"**
+* On click → expand full writer list
+* Add **"Less"** to collapse
+* Each writer clickable → filter books by writer_id
+
+---
+
+## 2️⃣ RATING FILTER
+
+* Remove "5 star and above"
+* Add "2 star and above"
+* Ensure dynamic filtering using DB values
+
+---
+
+## 3️⃣ WRITER REDIRECTION
+
+* After "Submit Application"
+  → Redirect to **My Books page**
+
+---
+
+## 4️⃣ ADD/UPDATE BOOK UI
+
+* Keep existing Navbar + Sidebar visible
+* Do NOT create separate layout
+
+---
+
+## 5️⃣ BOOK DELETE SYSTEM
+
+* Writer sends delete request
+* Store request in DB
+* Admin approves → delete from:
+
+  * books table
+  * writer panel
+
+---
+
+## 6️⃣ ADMIN BOOK MANAGEMENT
+
+### Sidebar → Books Dropdown:
+
+* Requests
+* Approved
+* Rejected
+
+### Requests Page:
+
+Tabs:
+
+* Add Request
+* Update Request
+* Delete Request
+
+Show ONLY requested data
+
+### Approved Page:
+
+* Show ONLY approved books
+
+### All Books:
+
+* Show ALL books (existing + approved)
+
+### Rejected:
+
+* Show rejected requests
+
+---
+
+## 7️⃣ PURCHASE COUNT
+
+* Increment purchase count after each order
+* Sync in:
+
+  * User panel
+  * Writer panel
+  * Admin panel
+
+---
+
+## 8️⃣ ADMIN WRITER LIST
+
+Change UI → List View
+
+Fields:
+
+* Writer Name
+* Commission Rate (Editable)
+* Joining Date
+* Block Option
+* Total Books Sold
+* Total Books Published
+* Total Revenue
+
+✔ Commission update must:
+
+* Reflect in writer panel
+* Affect payment calculations
+
+---
+
+## 9️⃣ ERROR FIX
+
+Fix:
+Table 'book_reads' doesn't exist
+
+✔ Create table OR fix query
+
+✔ Add Google Login for writers
+
+---
+
+## 🔟 USER EMAIL OTP LOGIN
+
+* Send 6-digit OTP after signup
+* Verify before login
+* Redirect to login page after verification
+
+---
+
+## 1️⃣1️⃣ ADMIN DASHBOARD CHARTS
+
+Dynamic charts:
+
+* Monthly Orders
+* Monthly Revenue
+* Order Status
+* Revenue by Category
+* Sales by Writer
+* New Users
+
+⚠️ IMPORTANT:
+
+* Calculate ONLY ADMIN COMMISSION
+* NOT total revenue
+
+---
+
+## 1️⃣2️⃣ DARK MODE FIX
+
+* Improve text visibility
+* Fix low contrast
+* Improve button clarity
+
+---
+
+## 1️⃣3️⃣ HOVER EFFECT
+
+* Increase glow
+* Increase spread
+
+---
+
+## 1️⃣4️⃣ WRITER ORDER LIST
+
+Show ONLY writer-specific orders:
+
+Based on:
+
+* writer_id
+* order_id
+* user_id
+
+Fields:
+
+* Username
+* Total Books
+* Total Price
+* Order Date
+
+---
+
+## 1️⃣5️⃣ SUBSCRIPTION PAYMENT
+
+* "Subscribe Now" → Razorpay
+* After payment → redirect back
+
+---
+
+## 1️⃣6️⃣ WRITER DASHBOARD CHARTS
+
+Charts:
+
+* Monthly Orders
+* Revenue
+* Order Status
+* Category Revenue
+* Top Books
+* New Users
+
+⚠️ Revenue = AFTER commission deduction
+
+---
+
+## 1️⃣7️⃣ BOOK STOCK SYSTEM
+
+* Writer sets stock
+* Reduce stock after order
+
+---
+
+## 1️⃣8️⃣ CART LIMIT
+
+* Max 15 quantity per book
+
+Update:
+
+* purchase_count
+* stock
+
+---
+
+## 1️⃣9️⃣ OUT OF STOCK UI
+
+If stock = 0:
+
+* Show overlay
+* Disable clicks
+* Show "Out of Stock"
+
+---
+
+## 2️⃣0️⃣ BLOCKED WRITER
+
+If blocked:
+
+* Books show "Not Available"
+* Disable interaction
+
+---
+
+## 2️⃣1️⃣ PAYMENT LOGIC
+
+* Admin gets commission
+* Writer gets remaining
+
+✔ Based on writer_id
+
+---
+
+## 2️⃣2️⃣ APPROVED WRITERS
+
+* Store approved writers in writers table
+
+---
+
+## 2️⃣3️⃣ PAYMENT DISTRIBUTION
+
+* Each writer gets ONLY their earnings
+* Admin gets ONLY commission
+
+✔ Reflect in:
+
+* Dashboard
+* Charts
+* Withdrawal system
+
+---
+
+# 🗄️ DATABASE CHANGES
+
+* Add all required queries in:
+
+👉 database/migrate.sql
+
+✔ Create new tables if needed
+✔ Add missing columns
+✔ Maintain compatibility
+
+---
+
+# 🧠 IMPLEMENTATION INSTRUCTIONS
+
+* Modify existing PHP, JS, AJAX logic
+* Use proper joins and queries
+* Avoid duplicate logic
+* Keep code modular
+
+---
+
+# 🧪 FINAL VALIDATION (MANDATORY)
+
+Test ALL:
+
+✔ Orders
+✔ Payment
+✔ Filters
+✔ Dashboard
+✔ Writer system
+✔ Admin panel
+
+✔ No errors
+✔ No UI break
+✔ No data mismatch
+
+---
+
+# 🚫 PROHIBITED
+
+❌ No system rewrite
+❌ No static data
+❌ No feature skipping
+❌ No breaking changes
+
+---
+
+# 🏆 FINAL INSTRUCTION
+
+Implement EVERYTHING exactly as defined.
+
+✔ Use existing system
+✔ Extend current code
+✔ Ensure stability
+✔ Ensure accuracy
+
+---
+
+# 🔥 FINAL LINE
+
+Enhance — NOT rebuild
+Dynamic — NOT static
+Stable — NOT risky
+
+---

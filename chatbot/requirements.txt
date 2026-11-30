@@ -1,0 +1,11 @@
+# ============================================
+# Readify AI Chatbot — Python Dependencies
+# ============================================
+# Install: pip install -r requirements.txt
+# ============================================
+
+flask==3.1.0
+flask-cors==5.0.1
+python-dotenv==1.1.0
+google-generativeai==0.8.5
+requests==2.32.3

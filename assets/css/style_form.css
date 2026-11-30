@@ -1,0 +1,225 @@
+/* ==============================
+
+  Common Styles for Login/Signup
+
+============================== */
+
+body {
+  background-image: url("../images/login_background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #3E2723 !important;
+}
+
+.login-card {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.3);
+  width: 100%;
+  max-width: 400px;
+}
+
+.text-center h3{
+    text-align: center;
+    font-weight: 600;
+}
+
+.form-group {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 35px 12px 5px;
+  border: none;
+  border-bottom: 2px solid #3E2723 !important;
+  background: transparent;
+  font-size: 15px;
+  font-weight: 500;
+  outline: none;
+}
+
+.form-group label {
+  position: absolute;
+  left: 5px;
+  top: 12px;
+  font-size: 14px;
+  color: #3E2723 !important;
+  pointer-events: none;
+  transition: 0.3s ease all;
+}
+
+/* Floating labels */
+.form-group input:focus ~ label,
+.form-group input:not(:placeholder-shown) ~ label,
+.form-group input:hover ~ label,
+.form-group textarea:focus ~ label,
+.form-group textarea:not(:placeholder-shown) ~ label,
+.form-group textarea:hover ~ label {
+  top: -12px !important;
+  font-size: 13px;
+  font-weight: 500;
+  color: #3E2723 !important; /* Highlight color */
+}
+
+.form-group input:focus {
+  border-bottom: 2px solid #3E2723 !important;
+}
+
+/* Password eye icon */
+.password-toggle {
+  position: absolute;
+  right: 10px;
+  top: 40%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 23px;
+  color: #3E2723;
+  line-height: 1;
+}
+
+.login-btn {
+  background-color: #c77d29;
+  color: #EEDFCC;
+  width: 100%;
+  border: none;
+  height: 45px;
+  font-weight: 600;
+  font-size: 16px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background-color: #a65e1a;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+
+.signup-link {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.signup-link a {
+  color: #3E2723;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.signup-link a:hover {
+  text-decoration: underline;
+}
+
+#password-strength {
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.text-danger {
+    color: red;
+    font-size: 12px;
+    margin-top: 3px;
+    display: block;
+} 
+
+@keyframes fadeInOut {
+    0% {opacity: 0; top: 0;}
+    10% {opacity: 1; top: 20px;}
+    90% {opacity: 1; top: 20px;}
+    100% {opacity: 0; top: 0;}
+}
+
+.success-popup {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #28a745;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    z-index: 9999;
+    opacity: 0;
+    animation: fadeInOut 4s forwards;
+}
+
+/* ✅ Popup Overlay (background dim) */
+#popupOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+
+/* ✅ Success message bar at top */
+#successMessage {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #d4edda;   /* Light green */
+    color: #155724;        /* Dark green */
+    padding: 12px 20px;
+    border-radius: 6px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    z-index: 9999;
+    min-width: 300px;
+    max-width: 500px;
+    animation: slideDown 0.4s ease-out;
+}
+
+/* ✅ OK Button inside top bar */
+#successMessage button {
+    background-color: #FFB300;
+    border: none;
+    color: #3E2723 !important;
+    padding: 5px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+#successMessage button:hover {
+    background-color: #FFD54F;
+}
+
+/* ✅ Slide down animation */
+@keyframes slideDown {
+    from { opacity: 0; transform: translate(-50%, -30px); }
+    to { opacity: 1; transform: translate(-50%, 0); }
+}
+
+.options-row { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  margin: 8px 0; 
+}
