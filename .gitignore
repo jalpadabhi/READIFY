@@ -1,0 +1,30 @@
+# Environment and sensitive files
+.env
+.env.*
+!.env.example
+
+# Composer dependencies (if Composer is used)
+ /vendor/
+
+# Logs
+*.log
+/logs/
+
+# Cache and temporary files
+/cache/
+/tmp/
+*.tmp
+
+# IDE settings
+/.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup files
+*.bak
+*.old
+*~
